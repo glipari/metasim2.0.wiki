@@ -3,8 +3,7 @@ TO DO List
 
 I see the following things that need to be done to evolve metasim.
 
-* Remove the dependency from the deprecated `auto_ptr<>` idiom. Modern C++ compilers use by default the new C++ standard, where auto_ptr has been deprecated. It is currently used in `factory.hpp`, which is used mainly by the generic parser to create objects dynamically from text files. 
-
+* Remove the dependency from the deprecated `auto_ptr<>` idiom. Modern C++ compilers use by default the new C++ standard, where auto_ptr has been deprecated. It is currently used in `factory.hpp`, which is used mainly by the generic parser to create objects dynamically from text files.  
 This would probably introduce a dependency on the compiler version: older compilers will not be able to compile metasim. However, we are in 2016 now, so I think it is the time to get rid of `auto_ptr<>`
 
 
